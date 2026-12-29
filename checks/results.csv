@@ -1,0 +1,326 @@
+test,message(s),generated,target,pass
+rephrased,Explain ai to a beginner.,"Artificial intelligence is software that can do tasks like recognizing speech, making decisions or generating text.","Artificial intelligence is software that can do tasks like recognizing speech, making decisions or generating text.",1
+followup,Explain ai to a beginner. / Can you show an example?,A voice assistant turns your spoken question into words and chooses a reply.,A voice assistant turns your spoken question into words and chooses a reply.,1
+rephrased,Explain ml to a beginner.,Machine learning means learning patterns from examples and using them to make predictions on new data.,Machine learning means learning patterns from examples and using them to make predictions on new data.,1
+followup,Explain ml to a beginner. / Can you show an example?,Show a model many emails marked spam or safe. It can learn to flag a new spam message.,Show a model many emails marked spam or safe. It can learn to flag a new spam message.,1
+rephrased,Explain deep learning to a beginner.,Deep learning uses neural networks with many layers. Each layer learns a different way to represent the input.,Deep learning uses neural networks with many layers. Each layer learns a different way to represent the input.,1
+followup,Explain deep learning to a beginner. / Can you show an example?,"In a face detector, early layers can spot edges and later layers can combine them into faces.","In a face detector, early layers can spot edges and later layers can combine them into faces.",1
+rephrased,Explain generative ai to a beginner.,"Generative AI learns patterns in data and uses them to create new content such as text, images or sound.","Generative AI learns patterns in data and uses them to create new content such as text, images or sound.",1
+followup,Explain generative ai to a beginner. / Can you show an example?,Give a language model the start of a story. It can generate the next words one at a time.,Give a language model the start of a story. It can generate the next words one at a time.,1
+rephrased,Explain neural network to a beginner.,A neural network is a set of connected layers that transform numbers. Training adjusts the connections to reduce errors.,A neural network is a set of connected layers that transform numbers. Training adjusts the connections to reduce errors.,1
+followup,Explain neural network to a beginner. / Can you show an example?,A network can turn the pixels of a handwritten digit into scores for the digits zero through nine.,A network can turn the pixels of a handwritten digit into scores for the digits zero through nine.,1
+rephrased,Explain neuron to a beginner.,"A neuron combines its inputs using weights, adds a bias if present and usually applies an activation function.","A neuron combines its inputs using weights, adds a bias if present and usually applies an activation function.",1
+followup,Explain neuron to a beginner. / Can you show an example?,A neuron can give a high score when several pixels form a line.,A neuron can give a high score when several pixels form a line.,1
+rephrased,Explain transformer to a beginner.,A Transformer is a neural network that uses attention to connect tokens with relevant parts of the input. I use it to predict the next token.,A Transformer is a neural network that uses attention to connect tokens with relevant parts of the input. I use it to predict the next token.,1
+followup,Explain transformer to a beginner. / Can you show an example?,"In the sentence the cat slept because it was tired, attention can connect it to cat.","In the sentence the cat slept because it was tired, attention can connect it to cat.",1
+rephrased,Explain loop transformer to a beginner.,A looped Transformer runs the same block several times. Each pass updates the token representations using shared weights.,A looped Transformer runs the same block several times. Each pass updates the token representations using shared weights.,1
+followup,Explain loop transformer to a beginner. / Can you show an example?,I run one block three times. Each pass takes the previous result as its input.,I run one block three times. Each pass takes the previous result as its input.,1
+rephrased,Explain attention to a beginner.,Attention lets a token combine information from other tokens by giving each one a weight based on relevance.,Attention lets a token combine information from other tokens by giving each one a weight based on relevance.,1
+followup,Explain attention to a beginner. / Can you show an example?,"In the sentence the cat slept because it was tired, attention can connect it to cat.","In the sentence the cat slept because it was tired, attention can connect it to cat.",1
+rephrased,Explain self attention to a beginner.,"Self attention builds queries, keys and values from the same sequence. Each token uses its query to select useful information from the others.","Self attention builds queries, keys and values from the same sequence. Each token uses its query to select useful information from the others.",1
+followup,Explain self attention to a beginner. / Can you show an example?,"In the red car stopped, the word car can attend to red to pick up its color.","In the red car stopped, the word car can attend to red to pick up its color.",1
+rephrased,Explain multi head attention to a beginner.,Multihead attention runs several attention calculations in parallel and mixes their outputs. Each head can learn different relationships.,Multihead attention runs several attention calculations in parallel and mixes their outputs. Each head can learn different relationships.,1
+followup,Explain multi head attention to a beginner. / Can you show an example?,One head might focus on nearby words while another tracks a name from earlier in the sentence.,One head might focus on nearby words while another tracks a name from earlier in the sentence.,1
+rephrased,Explain causal attention to a beginner.,Causal attention blocks future tokens. Each position can use only itself and earlier positions to predict what comes next.,Causal attention blocks future tokens. Each position can use only itself and earlier positions to predict what comes next.,1
+followup,Explain causal attention to a beginner. / Can you show an example?,"When predicting the third word of a sentence, the model can see only the first two words.","When predicting the third word of a sentence, the model can see only the first two words.",1
+rephrased,Explain query key value to a beginner.,"A query describes what a token needs. Keys are compared with the query, and the resulting weights determine how much of each value to use.","A query describes what a token needs. Keys are compared with the query, and the resulting weights determine how much of each value to use.",1
+followup,Explain query key value to a beginner. / Can you show an example?,"Think of a search. The query is your request, the keys are labels and the values are the information you get.","Think of a search. The query is your request, the keys are labels and the values are the information you get.",1
+rephrased,Explain token to a beginner.,"A token is one piece of text a model processes. It can be a word, part of a word or punctuation.","A token is one piece of text a model processes. It can be a word, part of a word or punctuation.",1
+followup,Explain token to a beginner. / Can you show an example?,"I split Hello world! into three tokens, one for each word and one for the exclamation mark.","I split Hello world! into three tokens, one for each word and one for the exclamation mark.",1
+rephrased,Explain tokenizer to a beginner.,A tokenizer splits text into pieces called tokens and assigns each piece a number.,A tokenizer splits text into pieces called tokens and assigns each piece a number.,1
+followup,Explain tokenizer to a beginner. / Can you show an example?,"I split Hello world! into three tokens, one for each word and one for the exclamation mark.","I split Hello world! into three tokens, one for each word and one for the exclamation mark.",1
+rephrased,Explain embedding to a beginner.,An embedding is a learned list of numbers that represents a token or other item in a model.,An embedding is a learned list of numbers that represents a token or other item in a model.,1
+followup,Explain embedding to a beginner. / Can you show an example?,A model can learn similar vectors for cat and kitten because they appear in similar sentences.,A model can learn similar vectors for cat and kitten because they appear in similar sentences.,1
+rephrased,Explain position encoding to a beginner.,Positional information helps a model distinguish different word orders. I use rotations of queries and keys to represent relative positions.,Positional information helps a model distinguish different word orders. I use rotations of queries and keys to represent relative positions.,1
+followup,Explain position encoding to a beginner. / Can you show an example?,Dog bites man and man bites dog contain the same words in different positions.,Dog bites man and man bites dog contain the same words in different positions.,1
+rephrased,Explain language model to a beginner.,A language model learns patterns in token sequences. A large language model has many parameters and typically trains on a large amount of text.,A language model learns patterns in token sequences. A large language model has many parameters and typically trains on a large amount of text.,1
+followup,Explain language model to a beginner. / Can you show an example?,"After the words the sky is, a language model might predict blue.","After the words the sky is, a language model might predict blue.",1
+rephrased,Explain nlp to a beginner.,"Natural language processing is the study of how computers can analyze, understand and generate human language.","Natural language processing is the study of how computers can analyze, understand and generate human language.",1
+followup,Explain nlp to a beginner. / Can you show an example?,"Translation, text classification and chat are all applications of NLP.","Translation, text classification and chat are all applications of NLP.",1
+rephrased,Explain gpt to a beginner.,GPT stands for Generative Pretrained Transformer. A GPT style model predicts the next token using the tokens before it.,GPT stands for Generative Pretrained Transformer. A GPT style model predicts the next token using the tokens before it.,1
+followup,Explain gpt to a beginner. / Can you show an example?,"After the words good morning, a model might predict everyone.","After the words good morning, a model might predict everyone.",1
+rephrased,Explain chatgpt to a beginner.,ChatGPT is a conversational AI assistant from OpenAI. It can generate text and help with questions and coding.,ChatGPT is a conversational AI assistant from OpenAI. It can generate text and help with questions and coding.,1
+followup,Explain chatgpt to a beginner. / Can you show an example?,You can ask it to explain a program or draft a short message.,You can ask it to explain a program or draft a short message.,1
+rephrased,Explain gemini to a beginner.,"Gemini is a family of AI models from Google. Some versions can process text, images and other inputs.","Gemini is a family of AI models from Google. Some versions can process text, images and other inputs.",1
+followup,Explain gemini to a beginner. / Can you show an example?,A multimodal model can take an image and a question about it as inputs.,A multimodal model can take an image and a question about it as inputs.,1
+rephrased,Explain claude to a beginner.,Claude is an AI assistant developed by Anthropic. It can help with tasks like writing and coding.,Claude is an AI assistant developed by Anthropic. It can help with tasks like writing and coding.,1
+followup,Explain claude to a beginner. / Can you show an example?,You can ask it to summarize a document or explain a function.,You can ask it to summarize a document or explain a function.,1
+rephrased,Explain model to a beginner.,A model is a mathematical system that maps inputs to outputs using parameters learned during training.,A model is a mathematical system that maps inputs to outputs using parameters learned during training.,1
+followup,Explain model to a beginner. / Can you show an example?,A model can take a photo as input and predict whether it shows a cat.,A model can take a photo as input and predict whether it shows a cat.,1
+rephrased,Explain training to a beginner.,"Training means making predictions, measuring mistakes and adjusting weights to reduce the loss over many examples.","Training means making predictions, measuring mistakes and adjusting weights to reduce the loss over many examples.",1
+followup,Explain training to a beginner. / Can you show an example?,A model predicts dog for a cat photo. Training changes its weights to make cat more likely next time.,A model predicts dog for a cat photo. Training changes its weights to make cat more likely next time.,1
+rephrased,Explain inference to a beginner.,Inference is using a trained model to make predictions with its current weights.,Inference is using a trained model to make predictions with its current weights.,1
+followup,Explain inference to a beginner. / Can you show an example?,"When you send me a message, I use inference to generate an answer one token at a time.","When you send me a message, I use inference to generate an answer one token at a time.",1
+rephrased,Explain pretraining to a beginner.,Pretraining teaches a model broad patterns from a dataset before it specializes in a particular task.,Pretraining teaches a model broad patterns from a dataset before it specializes in a particular task.,1
+followup,Explain pretraining to a beginner. / Can you show an example?,A language model can learn to predict the next token from many documents before learning to follow instructions.,A language model can learn to predict the next token from many documents before learning to follow instructions.,1
+rephrased,Explain fine tuning to a beginner.,Fine tuning continues training an existing model on examples selected for a particular task or style.,Fine tuning continues training an existing model on examples selected for a particular task or style.,1
+followup,Explain fine tuning to a beginner. / Can you show an example?,You could train an existing language model on pairs of questions and answers to improve its chat behavior.,You could train an existing language model on pairs of questions and answers to improve its chat behavior.,1
+rephrased,Explain backpropagation to a beginner.,Backpropagation uses the chain rule to calculate how each weight affects the loss. An optimizer uses those gradients to update the weights.,Backpropagation uses the chain rule to calculate how each weight affects the loss. An optimizer uses those gradients to update the weights.,1
+followup,Explain backpropagation to a beginner. / Can you show an example?,An error at the output sends gradient information back through each layer to the input embeddings.,An error at the output sends gradient information back through each layer to the input embeddings.,1
+rephrased,Explain gradient to a beginner.,A gradient tells us how a function changes as its inputs change. In training it shows how the loss changes with the weights.,A gradient tells us how a function changes as its inputs change. In training it shows how the loss changes with the weights.,1
+followup,Explain gradient to a beginner. / Can you show an example?,"I split Hello world! into three tokens, one for each word and one for the exclamation mark.","If increasing a weight increases the loss, a small step in the opposite direction can help.",0
+rephrased,Explain gradient descent to a beginner.,Gradient descent makes small updates in the direction opposite the gradient to reduce the loss.,Gradient descent makes small updates in the direction opposite the gradient to reduce the loss.,1
+followup,Explain gradient descent to a beginner. / Can you show an example?,"If a weight is 5 and the gradient is 2, a learning rate of 0.1 moves the weight to 4.8.","If a weight is 5 and the gradient is 2, a learning rate of 0.1 moves the weight to 4.8.",1
+rephrased,Explain loss to a beginner.,A loss function measures how far a prediction is from the target. Training tries to reduce the average loss.,A loss function measures how far a prediction is from the target. Training tries to reduce the average loss.,1
+followup,Explain loss to a beginner. / Can you show an example?,"If the correct word is blue, assigning it a low probability gives a high cross entropy loss.","If the correct word is blue, assigning it a low probability gives a high cross entropy loss.",1
+rephrased,Explain cross entropy to a beginner.,"For a single correct class, cross entropy is the negative log of the probability assigned to that class.","For a single correct class, cross entropy is the negative log of the probability assigned to that class.",1
+followup,Explain cross entropy to a beginner. / Can you show an example?,Giving the correct word a probability of 0.9 produces a smaller loss than giving it 0.1.,Giving the correct word a probability of 0.9 produces a smaller loss than giving it 0.1.,1
+rephrased,Explain epoch to a beginner.,An epoch is one complete pass through the training dataset. A model can see the same data over many epochs.,An epoch is one complete pass through the training dataset. A model can see the same data over many epochs.,1
+followup,Explain epoch to a beginner. / Can you show an example?,"With 100 training examples and batches of 10, one epoch takes 10 updates if each batch gets one update.","With 100 training examples and batches of 10, one epoch takes 10 updates if each batch gets one update.",1
+rephrased,Explain batch to a beginner.,A batch is a group of examples processed together. Batch size is the number of examples in that group.,A batch is a group of examples processed together. Batch size is the number of examples in that group.,1
+followup,Explain batch to a beginner. / Can you show an example?,"With 100 examples and a batch size of 10, one pass takes 10 batches.","With 100 examples and a batch size of 10, one pass takes 10 batches.",1
+rephrased,Explain learning rate to a beginner.,The learning rate controls the size of an optimizer update. A very large rate can make training unstable.,The learning rate controls the size of an optimizer update. A very large rate can make training unstable.,1
+followup,Explain learning rate to a beginner. / Can you show an example?,"In gradient descent, a learning rate of 0.1 multiplies the gradient by 0.1 before the update.","In gradient descent, a learning rate of 0.1 multiplies the gradient by 0.1 before the update.",1
+rephrased,Explain optimizer to a beginner.,An optimizer updates weights using gradients. AdamW tracks moving averages of gradients and their squares and applies separate weight decay.,An optimizer updates weights using gradients. AdamW tracks moving averages of gradients and their squares and applies separate weight decay.,1
+followup,Explain optimizer to a beginner. / Can you show an example?,I use AdamW to change the weights after each training batch.,I use AdamW to change the weights after each training batch.,1
+rephrased,Explain weights to a beginner.,Parameters are numbers a model learns during training. Weights control how much different inputs influence a result.,Parameters are numbers a model learns during training. Weights control how much different inputs influence a result.,1
+followup,Explain weights to a beginner. / Can you show an example?,A house price model might learn a large positive weight for floor area.,A house price model might learn a large positive weight for floor area.,1
+rephrased,Explain activation function to a beginner.,"An activation function can introduce nonlinearity, letting a network learn more complex patterns.","An activation function can introduce nonlinearity, letting a network learn more complex patterns.",1
+followup,Explain activation function to a beginner. / Can you show an example?,ReLU returns zero for a negative input and keeps a positive input unchanged.,ReLU returns zero for a negative input and keeps a positive input unchanged.,1
+rephrased,Explain softmax to a beginner.,Softmax turns scores into positive probabilities that add up to one. Larger scores get larger probabilities.,Softmax turns scores into positive probabilities that add up to one. Larger scores get larger probabilities.,1
+followup,Explain softmax to a beginner. / Can you show an example?,Two equal scores give probabilities of one half each.,Two equal scores give probabilities of one half each.,1
+rephrased,Explain temperature to a beginner.,Temperature controls how strongly sampling favors high scoring tokens. A higher value usually gives more varied replies.,Temperature controls how strongly sampling favors high scoring tokens. A higher value usually gives more varied replies.,1
+followup,Explain temperature to a beginner. / Can you show an example?,At zero I always pick the highest scoring token. Raise the slider to try different story endings.,At zero I always pick the highest scoring token. Raise the slider to try different story endings.,1
+rephrased,Explain context window to a beginner.,A context window is the number of tokens a model can consider at once. Mine holds 128 tokens including the reply.,A context window is the number of tokens a model can consider at once. Mine holds 128 tokens including the reply.,1
+followup,Explain context window to a beginner. / Can you show an example?,A long conversation may lose older details when they no longer fit in the window.,A long conversation may lose older details when they no longer fit in the window.,1
+rephrased,Explain kv cache to a beginner.,A KV cache saves keys and values for earlier tokens so the model can reuse them during generation.,A KV cache saves keys and values for earlier tokens so the model can reuse them during generation.,1
+followup,Explain kv cache to a beginner. / Can you show an example?,"When I generate a new word in the browser, I reuse the keys and values from the words before it.","When I generate a new word in the browser, I reuse the keys and values from the words before it.",1
+rephrased,Explain hallucination to a beginner.,A hallucination is a plausible sounding model output that contains false or unsupported information.,A hallucination is a plausible sounding model output that contains false or unsupported information.,1
+followup,Explain hallucination to a beginner. / Can you show an example?,A model might invent a book title when asked for a source. Check important claims.,A model might invent a book title when asked for a source. Check important claims.,1
+rephrased,Explain overfitting to a beginner.,Overfitting happens when a model learns the training examples too closely and performs poorly on new examples.,Overfitting happens when a model learns the training examples too closely and performs poorly on new examples.,1
+followup,Explain overfitting to a beginner. / Can you show an example?,A model may memorize the backgrounds in training photos and fail when a cat appears in a different room.,A model may memorize the backgrounds in training photos and fail when a cat appears in a different room.,1
+rephrased,Explain dataset to a beginner.,A dataset is a collection of examples used to train or evaluate a model.,A dataset is a collection of examples used to train or evaluate a model.,1
+followup,Explain dataset to a beginner. / Can you show an example?,A set of photos paired with animal names can train an image classifier.,A set of photos paired with animal names can train an image classifier.,1
+rephrased,Explain supervised learning to a beginner.,Supervised learning uses examples with known target outputs to learn a mapping from inputs to targets.,Supervised learning uses examples with known target outputs to learn a mapping from inputs to targets.,1
+followup,Explain supervised learning to a beginner. / Can you show an example?,Training on emails labeled spam or safe is supervised learning.,Training on emails labeled spam or safe is supervised learning.,1
+rephrased,Explain unsupervised learning to a beginner.,Unsupervised learning looks for structure in data without being given a target label for each example.,Unsupervised learning looks for structure in data without being given a target label for each example.,1
+followup,Explain unsupervised learning to a beginner. / Can you show an example?,Grouping similar songs using their sound features is one example.,Grouping similar songs using their sound features is one example.,1
+rephrased,Explain reinforcement learning to a beginner.,Reinforcement learning trains an agent to choose actions using feedback in the form of rewards.,Reinforcement learning trains an agent to choose actions using feedback in the form of rewards.,1
+followup,Explain reinforcement learning to a beginner. / Can you show an example?,A robot can learn a path through a maze by receiving a reward when it reaches the exit.,A robot can learn a path through a maze by receiving a reward when it reaches the exit.,1
+rephrased,Explain regression to a beginner.,Regression predicts a numerical value. Linear regression uses a weighted sum of input features plus a bias.,Regression predicts a numerical value. Linear regression uses a weighted sum of input features plus a bias.,1
+followup,Explain regression to a beginner. / Can you show an example?,You can predict the price of a house from its size and location.,You can predict the price of a house from its size and location.,1
+rephrased,Explain classification to a beginner.,Classification assigns an input to one or more categories.,Classification assigns an input to one or more categories.,1
+followup,Explain classification to a beginner. / Can you show an example?,A spam detector classifies an email as spam or safe.,A spam detector classifies an email as spam or safe.,1
+rephrased,Explain cnn to a beginner.,A convolutional neural network uses filters that slide across data to detect local patterns.,A convolutional neural network uses filters that slide across data to detect local patterns.,1
+followup,Explain cnn to a beginner. / Can you show an example?,A filter can detect vertical edges in an image.,A filter can detect vertical edges in an image.,1
+rephrased,Explain rnn to a beginner.,A recurrent neural network processes a sequence by carrying a hidden state from one step to the next.,A recurrent neural network processes a sequence by carrying a hidden state from one step to the next.,1
+followup,Explain rnn to a beginner. / Can you show an example?,An RNN reading a sentence updates its state each time it sees another word.,An RNN reading a sentence updates its state each time it sees another word.,1
+rephrased,Explain rag to a beginner.,Retrieval augmented generation gives a model relevant documents to use as context when writing an answer.,Retrieval augmented generation gives a model relevant documents to use as context when writing an answer.,1
+followup,Explain rag to a beginner. / Can you show an example?,A study assistant might search your class notes before explaining a topic.,A study assistant might search your class notes before explaining a topic.,1
+rephrased,Explain python to a beginner.,"Python is a programming language used for automation, web development and machine learning. Indentation groups its statements.","Python is a programming language used for automation, web development and machine learning. Indentation groups its statements.",1
+followup,Explain python to a beginner. / Can you show an example?,"The expression sum([2, 3]) gives 5 in Python.","The expression sum([2, 3]) gives 5 in Python.",1
+rephrased,Explain numpy to a beginner.,NumPy is a Python library for arrays and fast mathematical operations. My training code uses it for matrix calculations.,NumPy is a Python library for arrays and fast mathematical operations. My training code uses it for matrix calculations.,1
+followup,Explain numpy to a beginner. / Can you show an example?,You can multiply two compatible NumPy matrices using the @ operator.,You can multiply two compatible NumPy matrices using the @ operator.,1
+rephrased,Explain pytorch to a beginner.,PyTorch is a library for working with tensors and building neural networks. It can calculate gradients automatically.,PyTorch is a library for working with tensors and building neural networks. It can calculate gradients automatically.,1
+followup,Explain pytorch to a beginner. / Can you show an example?,You can define a linear layer and use backpropagation to train it.,You can define a linear layer and use backpropagation to train it.,1
+rephrased,Explain programming to a beginner.,Programming means writing instructions that a computer can follow to solve a problem.,Programming means writing instructions that a computer can follow to solve a problem.,1
+followup,Explain programming to a beginner. / Can you show an example?,"A program can read marks, find the average and print the result.","A program can read marks, find the average and print the result.",1
+rephrased,Explain algorithm to a beginner.,An algorithm is a finite sequence of steps for solving a problem.,An algorithm is a finite sequence of steps for solving a problem.,1
+followup,Explain algorithm to a beginner. / Can you show an example?,"To find the largest number in a list, keep the largest value seen so far as you scan the list.","To find the largest number in a list, keep the largest value seen so far as you scan the list.",1
+rephrased,Explain data structure to a beginner.,A data structure organizes information so a program can access or update it. DSA covers data structures and algorithms.,A data structure organizes information so a program can access or update it. DSA covers data structures and algorithms.,1
+followup,Explain data structure to a beginner. / Can you show an example?,A queue stores items in the order they arrive. A stack removes the newest item first.,A queue stores items in the order they arrive. A stack removes the newest item first.,1
+rephrased,Explain array to a beginner.,An array stores a sequence of elements that you access by index.,An array stores a sequence of elements that you access by index.,1
+followup,Explain array to a beginner. / Can you show an example?,"In an array containing 7, 4 and 9, the element at index zero is 7 if indexing starts at zero.","In an array containing 7, 4 and 9, the element at index zero is 7 if indexing starts at zero.",1
+rephrased,Explain stack to a beginner.,"A stack uses last in, first out order. Push adds an item to the top and pop removes the top item.","A stack uses last in, first out order. Push adds an item to the top and pop removes the top item.",1
+followup,Explain stack to a beginner. / Can you show an example?,Push 10 and then 20. The first pop returns 20.,Push 10 and then 20. The first pop returns 20.,1
+rephrased,Explain queue to a beginner.,"A queue uses first in, first out order. Enqueue adds an item at the rear and dequeue removes the front item.","A queue uses first in, first out order. Enqueue adds an item at the rear and dequeue removes the front item.",1
+followup,Explain queue to a beginner. / Can you show an example?,Insert 10 and then 20. The first removal gives 10.,Insert 10 and then 20. The first removal gives 10.,1
+rephrased,Explain linked list to a beginner.,A linked list stores elements in nodes. Each node in a singly linked list holds data and a link to the next node.,A linked list stores elements in nodes. Each node in a singly linked list holds data and a link to the next node.,1
+followup,Explain linked list to a beginner. / Can you show an example?,"In a list containing 5 then 8, the first node holds 5 and links to the node holding 8.","In a list containing 5 then 8, the first node holds 5 and links to the node holding 8.",1
+rephrased,Explain tree to a beginner.,A tree is a hierarchical data structure made of nodes and edges. A rooted tree starts at a root node.,A tree is a hierarchical data structure made of nodes and edges. A rooted tree starts at a root node.,1
+followup,Explain tree to a beginner. / Can you show an example?,A folder containing subfolders is a simple example of a tree.,A folder containing subfolders is a simple example of a tree.,1
+rephrased,Explain bst to a beginner.,A binary search tree keeps smaller keys in the left subtree and larger keys in the right subtree for distinct keys.,A binary search tree keeps smaller keys in the left subtree and larger keys in the right subtree for distinct keys.,1
+followup,Explain bst to a beginner. / Can you show an example?,"Insert 8, 3 and 10. The root is 8, with 3 on the left and 10 on the right.","Insert 8, 3 and 10. The root is 8, with 3 on the left and 10 on the right.",1
+rephrased,Explain avl to a beginner.,An AVL tree is a binary search tree where the heights of the two subtrees at each node differ by at most one.,An AVL tree is a binary search tree where the heights of the two subtrees at each node differ by at most one.,1
+followup,Explain avl to a beginner. / Can you show an example?,"Inserting 10, 20 and 30 in order needs a left rotation that brings 20 to the root.","Inserting 10, 20 and 30 in order needs a left rotation that brings 20 to the root.",1
+rephrased,Explain recursion to a beginner.,Recursion is when a function calls itself on a smaller version of a problem. A base case stops the calls.,Recursion is when a function calls itself on a smaller version of a problem. A base case stops the calls.,1
+followup,Explain recursion to a beginner. / Can you show an example?,"The factorial of 4 is 4 times the factorial of 3. The recursion stops at the factorial of zero, which is 1.","The factorial of 4 is 4 times the factorial of 3. The recursion stops at the factorial of zero, which is 1.",1
+rephrased,Explain binary search to a beginner.,Binary search finds a target in sorted data by comparing it with the middle element and discarding half the remaining range.,Binary search finds a target in sorted data by comparing it with the middle element and discarding half the remaining range.,1
+followup,Explain binary search to a beginner. / Can you show an example?,"To find 7 in the sorted list 1, 3, 5, 7, 9, compare it with 5 and then search the right half.","To find 7 in the sorted list 1, 3, 5, 7, 9, compare it with 5 and then search the right half.",1
+rephrased,Explain operating system to a beginner.,"An operating system manages hardware, memory, files and running programs. It provides services to applications.","An operating system manages hardware, memory, files and running programs. It provides services to applications.",1
+followup,Explain operating system to a beginner. / Can you show an example?,Windows and Linux are examples of operating systems.,Windows and Linux are examples of operating systems.,1
+rephrased,Explain cpu to a beginner.,The CPU executes program instructions and controls many operations in a computer.,The CPU executes program instructions and controls many operations in a computer.,1
+followup,Explain cpu to a beginner. / Can you show an example?,"A CPU can fetch an addition instruction, decode it and add two numbers.","A CPU can fetch an addition instruction, decode it and add two numbers.",1
+rephrased,Explain gpu to a beginner.,A GPU is a processor designed to perform many operations in parallel. It is useful for graphics and neural network training.,A GPU is a processor designed to perform many operations in parallel. It is useful for graphics and neural network training.,1
+followup,Explain gpu to a beginner. / Can you show an example?,A GPU can calculate many entries of a large matrix product at the same time.,A GPU can calculate many entries of a large matrix product at the same time.,1
+rephrased,Explain ram to a beginner.,RAM is temporary working memory used to hold data and programs while they are in use.,RAM is temporary working memory used to hold data and programs while they are in use.,1
+followup,Explain ram to a beginner. / Can you show an example?,"When you open a file, the program can load its contents into RAM.","When you open a file, the program can load its contents into RAM.",1
+rephrased,Explain git to a beginner.,Git is a version control system that tracks changes to files. It works locally on your computer.,Git is a version control system that tracks changes to files. It works locally on your computer.,1
+followup,Explain git to a beginner. / Can you show an example?,A commit saves a snapshot of your project that you can return to later.,A commit saves a snapshot of your project that you can return to later.,1
+rephrased,Explain html to a beginner.,HTML describes the structure and content of a web page using elements.,HTML describes the structure and content of a web page using elements.,1
+followup,Explain html to a beginner. / Can you show an example?,A paragraph element holds a block of text on a page.,A paragraph element holds a block of text on a page.,1
+rephrased,Explain css to a beginner.,CSS controls the appearance and layout of web pages.,CSS controls the appearance and layout of web pages.,1
+followup,Explain css to a beginner. / Can you show an example?,You can use CSS to change a button color or align items in a row.,You can use CSS to change a button color or align items in a row.,1
+rephrased,Explain javascript to a beginner.,JavaScript is a programming language often used to make web pages interactive.,JavaScript is a programming language often used to make web pages interactive.,1
+followup,Explain javascript to a beginner. / Can you show an example?,A click handler can change the text on a button when you press it.,A click handler can change the text on a button when you press it.,1
+rephrased,Explain react to a beginner.,React is a library for building user interfaces from reusable components. Changes to state can update the screen.,React is a library for building user interfaces from reusable components. Changes to state can update the screen.,1
+followup,Explain react to a beginner. / Can you show an example?,A counter component can store a number in state and increase it when you click a button.,A counter component can store a number in state and increase it when you click a button.,1
+rephrased,Explain api to a beginner.,An API is an interface that lets one piece of software use functions or data provided by another.,An API is an interface that lets one piece of software use functions or data provided by another.,1
+followup,Explain api to a beginner. / Can you show an example?,A weather app could request a forecast from a remote service. My chat model runs locally.,A weather app could request a forecast from a remote service. My chat model runs locally.,1
+rephrased,Explain variable to a beginner.,A variable is a name a program uses to refer to a value.,A variable is a name a program uses to refer to a value.,1
+followup,Explain variable to a beginner. / Can you show an example?,"In Python, score = 10 assigns the value 10 to the name score.","In Python, score = 10 assigns the value 10 to the name score.",1
+rephrased,Explain function to a beginner.,A function is a reusable block of code that can take inputs and return a result.,A function is a reusable block of code that can take inputs and return a result.,1
+followup,Explain function to a beginner. / Can you show an example?,A function named square might take 4 as input and return 16.,A function named square might take 4 as input and return 16.,1
+rephrased,Explain loop to a beginner.,A loop repeats a set of instructions for a sequence of items or while a condition holds.,A loop repeats a set of instructions for a sequence of items or while a condition holds.,1
+followup,Explain loop to a beginner. / Can you show an example?,A loop can visit each number in a list and add it to a running total.,A loop can visit each number in a list and add it to a running total.,1
+rephrased,Explain matrix to a beginner.,A matrix is a rectangular arrangement of numbers in rows and columns.,A matrix is a rectangular arrangement of numbers in rows and columns.,1
+followup,Explain matrix to a beginner. / Can you show an example?,A table with two rows and three columns is a 2 by 3 matrix.,A table with two rows and three columns is a 2 by 3 matrix.,1
+rephrased,Explain vector to a beginner.,"A vector is an ordered list of numbers. It can represent a point, a direction or features of an object.","A vector is an ordered list of numbers. It can represent a point, a direction or features of an object.",1
+followup,Explain vector to a beginner. / Can you show an example?,The numbers 3 and 4 can represent a point in a plane.,The numbers 3 and 4 can represent a point in a plane.,1
+rephrased,Explain probability to a beginner.,Probability measures how likely an event is on a scale from zero to one.,Probability measures how likely an event is on a scale from zero to one.,1
+followup,Explain probability to a beginner. / Can you show an example?,A fair coin has a probability of one half of landing heads.,A fair coin has a probability of one half of landing heads.,1
+story,Write a story about a robot on the moon.,A robot on the moon found a bottle full of laughter. One little shake made the whole world smile.,A robot on the moon ...,1
+story,Write a story about a robot in the school.,A robot in the school found a star with no light left. One small act of kindness made it shine again.,A robot in the school ...,1
+story,Write a story about a fox on the mountain.,A fox on the mountain found a star with no light left. One small act of kindness made it shine again.,A fox on the mountain ...,1
+story,Write a story about a dragon in the garden.,A dragon in the garden found a star with no light left. One small act of kindness made it shine again.,A dragon in the garden ...,1
+story,Write a story about a cat in the ocean.,A cat in the ocean found a star with no light left. One small act of kindness made it shine again.,A cat in the ocean ...,1
+story,Write a story about a dog in the castle.,A dog in the castle found a star with no light left. One small act of kindness made it shine again.,A dog in the castle ...,1
+story,Write a story about a bird in the city.,A bird in the city found a star with no light left. One small act of kindness made it shine again.,A bird in the city ...,1
+story,Write a story about a bird in space.,A bird in space found a bottle full of laughter. One little shake made the whole world smile.,A bird in space ...,1
+story,Write a story about a rabbit in the library.,A rabbit in the library found a star with no light left. One small act of kindness made it shine again.,A rabbit in the library ...,1
+story,Write a story about an astronaut in the desert.,An astronaut in the desert found a star with no light left. One small act of kindness made it shine again.,An astronaut in the desert ...,1
+story,Write a story about a wizard in the forest.,A wizard in the forest found a star with no light left. One small act of kindness made it shine again.,A wizard in the forest ...,1
+story,Write a story about a wizard in the village.,A wizard in the village found a star with no light left. One small act of kindness made it shine again.,A wizard in the village ...,1
+story,Write a story about a student on the river.,A student on the river found a bottle full of laughter. One little shake made the whole world smile.,A student on the river ...,1
+story,Write a story about a tiger on the beach.,A tiger on the beach found a bottle full of laughter. One little shake made the whole world smile.,A tiger on the beach ...,1
+story,Write a story about an owl on the moon.,An owl on the moon found a bottle full of laughter. One little shake made the whole world smile.,An owl on the moon ...,1
+story,Write a story about an owl in the school.,An owl in the school found a star with no light left. One small act of kindness made it shine again.,An owl in the school ...,1
+story,Write a story about a girl on the mountain.,A girl on the mountain found a star with no light left. One small act of kindness made it shine again.,A girl on the mountain ...,1
+story,Write a story about a boy in the garden.,A boy in the garden found a star with no light left. One small act of kindness made it shine again.,A boy in the garden ...,1
+story,Write a story about a panda in the ocean.,A panda in the ocean found a star with no light left. One small act of kindness made it shine again.,A panda in the ocean ...,1
+story,Write a story about a scientist in the castle.,A scientist in the castle found a star with no light left. One small act of kindness made it shine again.,A scientist in the castle ...,1
+story,Write a story about a mouse in the city.,A mouse in the city found a star with no light left. One small act of kindness made it shine again.,A mouse in the city ...,1
+story,Write a story about a mouse in space.,A mouse in space found a star with no light left. One small act of kindness made it shine again.,A mouse in space ...,1
+story,Write a story about a turtle in the library.,A turtle in the library found a star with no light left. One small act of kindness made it shine again.,A turtle in the library ...,1
+name,My name is Suhas. / What is my name?,Your name is Suhas.,Suhas,1
+name,My name is Asha. / What is my name?,Your name is Asha.,Asha,1
+name,My name is Arjun. / What is my name?,Your name is Arjun.,Arjun,1
+name,My name is Ravi. / What is my name?,Your name is Ravi.,Ravi,1
+name,My name is Rahul. / What is my name?,Your name is Rahul.,Rahul,1
+name,My name is Priya. / What is my name?,Your name is Priya.,Priya,1
+name,My name is Neha. / What is my name?,Your name is Neha.,Neha,1
+name,My name is Maya. / What is my name?,Your name is Maya.,Maya,1
+name,My name is Sam. / What is my name?,Your name is Sam.,Sam,1
+name,My name is Aditya. / What is my name?,Your name is Aditya.,Aditya,1
+name,My name is Anu. / What is my name?,Your name is Anu.,Anu,1
+name,My name is Ananya. / What is my name?,Your name is Ananya.,Ananya,1
+name,My name is Alex. / What is my name?,Your name is Alex.,Alex,1
+name,My name is Raj. / What is my name?,Your name is Raj.,Raj,1
+name,My name is Riya. / What is my name?,Your name is Riya.,Riya,1
+name,My name is Kiran. / What is my name?,Your name is Kiran.,Kiran,1
+name,My name is Leo. / What is my name?,Your name is Leo.,Leo,1
+name,My name is Sara. / What is my name?,Your name is Sara.,Sara,1
+name,My name is Mia. / What is my name?,Your name is Mia.,Mia,1
+name,My name is John. / What is my name?,Your name is John.,John,1
+name,My name is Max. / What is my name?,Your name is Max.,Max,1
+name,My name is Arya. / What is my name?,Your name is Arya.,Arya,1
+name,My name is Rehan. / What is my name?,Your name is Rehan.,Rehan,1
+name,My name is Sahil. / What is my name?,Your name is Sahil.,Sahil,1
+name,My name is Zahid. / What is my name?,Your name is Zahid.,Zahid,1
+name,My name is Alice. / What is my name?,Your name is Alice.,Alice,1
+name,My name is Bob. / What is my name?,Your name is Bob.,Bob,1
+name,My name is Aman. / What is my name?,Your name is Aman.,Aman,1
+name,My name is Krishna. / What is my name?,Your name is Krishna.,Krishna,1
+name,My name is Rohan. / What is my name?,Your name is Rohan.,Rohan,1
+name,My name is Anil. / What is my name?,Your name is Anil.,Anil,1
+name,My name is Nisha. / What is my name?,Your name is Nisha.,Nisha,1
+addition,0+0,0 + 0 = 0.,0 + 0 = 0.,1
+addition,0+1,0 + 1 = 1.,0 + 1 = 1.,1
+addition,0+2,0 + 2 = 2.,0 + 2 = 2.,1
+addition,0+3,0 + 3 = 3.,0 + 3 = 3.,1
+addition,0+4,0 + 4 = 4.,0 + 4 = 4.,1
+addition,0+5,0 + 5 = 5.,0 + 5 = 5.,1
+addition,0+6,0 + 6 = 6.,0 + 6 = 6.,1
+addition,0+7,0 + 7 = 7.,0 + 7 = 7.,1
+addition,0+8,0 + 8 = 8.,0 + 8 = 8.,1
+addition,0+9,0 + 9 = 9.,0 + 9 = 9.,1
+addition,1+0,1 + 0 = 1.,1 + 0 = 1.,1
+addition,1+1,1 + 1 = 2.,1 + 1 = 2.,1
+addition,1+2,1 + 2 = 3.,1 + 2 = 3.,1
+addition,1+3,1 + 3 = 4.,1 + 3 = 4.,1
+addition,1+4,1 + 4 = 5.,1 + 4 = 5.,1
+addition,1+5,1 + 5 = 6.,1 + 5 = 6.,1
+addition,1+6,1 + 6 = 7.,1 + 6 = 7.,1
+addition,1+7,1 + 7 = 8.,1 + 7 = 8.,1
+addition,1+8,1 + 8 = 9.,1 + 8 = 9.,1
+addition,1+9,1 + 9 = 10.,1 + 9 = 10.,1
+addition,2+0,2 + 0 = 2.,2 + 0 = 2.,1
+addition,2+1,2 + 1 = 3.,2 + 1 = 3.,1
+addition,2+2,2 + 2 = 4.,2 + 2 = 4.,1
+addition,2+3,2 + 3 = 5.,2 + 3 = 5.,1
+addition,2+4,2 + 4 = 6.,2 + 4 = 6.,1
+addition,2+5,2 + 5 = 7.,2 + 5 = 7.,1
+addition,2+6,2 + 6 = 8.,2 + 6 = 8.,1
+addition,2+7,2 + 7 = 9.,2 + 7 = 9.,1
+addition,2+8,2 + 8 = 10.,2 + 8 = 10.,1
+addition,2+9,2 + 9 = 11.,2 + 9 = 11.,1
+addition,3+0,3 + 0 = 3.,3 + 0 = 3.,1
+addition,3+1,3 + 1 = 4.,3 + 1 = 4.,1
+addition,3+2,3 + 2 = 5.,3 + 2 = 5.,1
+addition,3+3,3 + 3 = 6.,3 + 3 = 6.,1
+addition,3+4,3 + 4 = 7.,3 + 4 = 7.,1
+addition,3+5,3 + 5 = 8.,3 + 5 = 8.,1
+addition,3+6,3 + 6 = 9.,3 + 6 = 9.,1
+addition,3+7,3 + 7 = 10.,3 + 7 = 10.,1
+addition,3+8,3 + 8 = 11.,3 + 8 = 11.,1
+addition,3+9,3 + 9 = 12.,3 + 9 = 12.,1
+addition,4+0,4 + 0 = 4.,4 + 0 = 4.,1
+addition,4+1,4 + 1 = 5.,4 + 1 = 5.,1
+addition,4+2,4 + 2 = 6.,4 + 2 = 6.,1
+addition,4+3,4 + 3 = 7.,4 + 3 = 7.,1
+addition,4+4,4 + 4 = 8.,4 + 4 = 8.,1
+addition,4+5,4 + 5 = 9.,4 + 5 = 9.,1
+addition,4+6,4 + 6 = 10.,4 + 6 = 10.,1
+addition,4+7,4 + 7 = 11.,4 + 7 = 11.,1
+addition,4+8,4 + 8 = 12.,4 + 8 = 12.,1
+addition,4+9,4 + 9 = 13.,4 + 9 = 13.,1
+addition,5+0,5 + 0 = 5.,5 + 0 = 5.,1
+addition,5+1,5 + 1 = 6.,5 + 1 = 6.,1
+addition,5+2,5 + 2 = 7.,5 + 2 = 7.,1
+addition,5+3,5 + 3 = 8.,5 + 3 = 8.,1
+addition,5+4,5 + 4 = 9.,5 + 4 = 9.,1
+addition,5+5,5 + 5 = 10.,5 + 5 = 10.,1
+addition,5+6,5 + 6 = 11.,5 + 6 = 11.,1
+addition,5+7,5 + 7 = 12.,5 + 7 = 12.,1
+addition,5+8,5 + 8 = 13.,5 + 8 = 13.,1
+addition,5+9,5 + 9 = 14.,5 + 9 = 14.,1
+addition,6+0,6 + 0 = 6.,6 + 0 = 6.,1
+addition,6+1,6 + 1 = 7.,6 + 1 = 7.,1
+addition,6+2,6 + 2 = 8.,6 + 2 = 8.,1
+addition,6+3,6 + 3 = 9.,6 + 3 = 9.,1
+addition,6+4,6 + 4 = 10.,6 + 4 = 10.,1
+addition,6+5,6 + 5 = 11.,6 + 5 = 11.,1
+addition,6+6,6 + 6 = 12.,6 + 6 = 12.,1
+addition,6+7,6 + 7 = 13.,6 + 7 = 13.,1
+addition,6+8,6 + 8 = 14.,6 + 8 = 14.,1
+addition,6+9,6 + 9 = 15.,6 + 9 = 15.,1
+addition,7+0,7 + 0 = 7.,7 + 0 = 7.,1
+addition,7+1,7 + 1 = 8.,7 + 1 = 8.,1
+addition,7+2,7 + 2 = 9.,7 + 2 = 9.,1
+addition,7+3,7 + 3 = 10.,7 + 3 = 10.,1
+addition,7+4,7 + 4 = 11.,7 + 4 = 11.,1
+addition,7+5,7 + 5 = 12.,7 + 5 = 12.,1
+addition,7+6,7 + 6 = 13.,7 + 6 = 13.,1
+addition,7+7,7 + 7 = 14.,7 + 7 = 14.,1
+addition,7+8,7 + 8 = 15.,7 + 8 = 15.,1
+addition,7+9,7 + 9 = 16.,7 + 9 = 16.,1
+addition,8+0,8 + 0 = 8.,8 + 0 = 8.,1
+addition,8+1,8 + 1 = 9.,8 + 1 = 9.,1
+addition,8+2,8 + 2 = 10.,8 + 2 = 10.,1
+addition,8+3,8 + 3 = 11.,8 + 3 = 11.,1
+addition,8+4,8 + 4 = 12.,8 + 4 = 12.,1
+addition,8+5,8 + 5 = 13.,8 + 5 = 13.,1
+addition,8+6,8 + 6 = 14.,8 + 6 = 14.,1
+addition,8+7,8 + 7 = 15.,8 + 7 = 15.,1
+addition,8+8,8 + 8 = 16.,8 + 8 = 16.,1
+addition,8+9,8 + 9 = 17.,8 + 9 = 17.,1
+addition,9+0,9 + 0 = 9.,9 + 0 = 9.,1
+addition,9+1,9 + 1 = 10.,9 + 1 = 10.,1
+addition,9+2,9 + 2 = 11.,9 + 2 = 11.,1
+addition,9+3,9 + 3 = 12.,9 + 3 = 12.,1
+addition,9+4,9 + 4 = 13.,9 + 4 = 13.,1
+addition,9+5,9 + 5 = 14.,9 + 5 = 14.,1
+addition,9+6,9 + 6 = 15.,9 + 6 = 15.,1
+addition,9+7,9 + 7 = 16.,9 + 7 = 16.,1
+addition,9+8,9 + 8 = 17.,9 + 8 = 17.,1
+addition,9+9,9 + 9 = 18.,9 + 9 = 18.,1

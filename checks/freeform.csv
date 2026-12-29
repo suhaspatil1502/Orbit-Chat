@@ -1,0 +1,25 @@
+question,unknown_tokens,greedy_reply
+"Hi Orbit, what can I ask you?",0,"I can explain AI and coding basics, give examples and make up short stories. Try asking me about attention."
+How do I make a chat model like you without using any API?,0,An API key is a credential for a service. I run locally with my own weights and need no key.
+What does a machine learning model actually learn?,1,"I don't know enough about that yet. Try asking about AI, coding or a short story."
+Could you briefly explain the role of attention?,1,Attention lets a token combine information from other tokens by giving each one a weight based on relevance.
+Why does a looped Transformer reuse weights?,0,Parameters are numbers a model learns during training. Weights control how much different inputs influence a result.
+Explain a neural network like I am new to AI.,0,What are you learning right now? I can help with AI basics and data structures.
+How do you pick the next word in your answer?,0,"I can explain AI and coding basics, give examples and make up short stories. Try asking me about attention."
+Why do models sometimes make mistakes?,1,"I don't know enough about that yet. Try asking about AI, coding or a short story."
+How can I get started with Python?,0,"Start with variables, conditions, loops and functions. Write a small program that calculates the average of a list of marks."
+Can you help me learn Python?,0,"Start with variables, conditions, loops and functions. Write a small program that calculates the average of a list of marks."
+Compare stacks and queues for me.,0,"A stack uses last in, first out order. Push adds an item to the top and pop removes the top item."
+Is a queue first in or last in?,0,Glad to hear that! What would you like to do next?
+What do you know about India?,0,India is a country in South Asia. Its capital is New Delhi.
+Can you write a tiny story about a tiger on the beach?,0,A tiger on the beach found a bottle full of laughter. One little shake made the whole world smile.
+Tell me a tale of a brave cat next to the ocean.,2,A cat in the ocean found a star with no light left. One small act of kindness made it shine again.
+What is your favorite song?,0,"I can explain AI and coding basics, give examples and make up short stories. Try asking me about attention."
+Write Python code to print the first ten primes.,2,"I don't know enough about that yet. Try asking about AI, coding or a short story."
+How many moons does Mars have?,2,"I don't know enough about that yet. Try asking about AI, coding or a short story."
+What is the capital of Japan?,1,I'm not sure about that. Can you ask a short question about AI or programming?
+What is 27 plus 15?,1,I'm not sure about that. Can you ask a short question about AI or programming?
+What is the weather outside right now?,1,I have no live data. I can help with a small set of AI and programming topics.
+Can you explain quantum entanglement in simple words?,2,"I don't know enough about that yet. Try asking about AI, coding or a short story."
+My name is Taran. Nice to meet you.,1,Nice to meet you too! What are you curious about?
+How do I fix a broken bicycle tire?,3,I'm not sure about that. Can you ask a short question about AI or programming?
