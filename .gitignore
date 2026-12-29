@@ -30,6 +30,7 @@ private/
 /*.csv
 /*.html
 !/Orbit-Chat.html
+!/index.html
 *.tar
 *.zip
 *.log

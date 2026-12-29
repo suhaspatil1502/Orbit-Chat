@@ -1,10 +1,12 @@
 # Orbit
 
+**[Open Orbit Chat →](https://suhaspatil1502.github.io/Orbit-Chat/)** · Runs in your browser. No sign-in or API key needed.
+
 A small language model you can train, edit and chat with offline. It started with random weights and learned to predict the next token of a reply. The Python training code uses NumPy for arithmetic. The browser uses plain JavaScript. Neither client calls a service, loads another model or searches an answer database.
 
 ## Start chatting
 
-1. Clone this repository or extract the downloaded ZIP. Open **Orbit-Chat.html** in Chrome, Edge or Firefox.
+1. [Try the live chat](https://suhaspatil1502.github.io/Orbit-Chat/) or open **Orbit-Chat.html** from a downloaded copy of this repository in Chrome, Edge or Firefox.
 2. Ask **What is a looped Transformer?** Then ask **Give me an example.**
 3. Click **Inspect tokens** below the answer. Step forward to see the model’s predictions at each position. The numbers under **Inside the loop** describe the size of the hidden vector. They are not a record of thoughts.
 4. Ask **Write a story about a robot on the moon.** Increase the temperature in **Model lab** and click **Try again** for another version.
